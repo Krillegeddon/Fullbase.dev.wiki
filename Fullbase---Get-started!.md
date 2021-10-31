@@ -1,15 +1,15 @@
-# Fullbase – Get Started
-## Database
-### Add Table Groups
+
+# Database
+## Add Table Groups
 If you want, you can use table groups to group tables together. To create a new table group, click the + sign on the top of this panel.
-### Add Table
+## Add Table
 To create a new table, click the table button [T] on the table group where you want your new table to be.
 
-### Add Field
+## Add Field
 To create a new field, click the F-button on the table.
 Type the name of the field ("UserName" in this example) and also type. If type is "string", you also need to specify the length (100 in this example)
 
-### Add Foreign Key / Parent relation
+## Add Foreign Key / Parent relation
 To create a foreign key to a parent table, click the R-button on the table. Enter the object name of the parent. By default, this name is the same as the table name. "Department" in this example
 
 In this example, we have just added a foreign key to the Person table to Department table. I.e. each person will belong to one Department.
@@ -27,7 +27,7 @@ A modal is now shown:
 In this case, on the Person table, we want to use a recursive relation. Each Person will have a Manager, which is a foreign key back to Person.
 There will be a column on Person table named ManagerID, it will point to table Person. On the parent table (in this case the same), there will be a list of Persons, and that list will be named Employees instead of Persons:
 
-Augmented Views
+## Augmented Views
 There are scenarios where you need to add fields in a select statement that requires some traditional SQL hacking. For instance when you need to count occurances or do some other lookup or logic. For this, Fullbase has something called Augmented Views.
 An Augmented View is always connected to a table. In order to create a new Augmented View, just click the V-icon on the Table:
 
@@ -37,7 +37,7 @@ In this example there are two columns, one named TempNum and the other Quadruple
 
 The view must first include the primary key and then a matching field for each specified field. In future versions, Fullbase will automatically generate fields based on SQL.
 
-Controllers
+## Controllers
 A controller will result in code for CRUD operations to all involved tables. Svelte components are created for:
 Filter – this is where your user can enter search criteria and click the "Search button".
 Search – this is the grid where your user will see the search results. Your user can click a row which then loads the details.
