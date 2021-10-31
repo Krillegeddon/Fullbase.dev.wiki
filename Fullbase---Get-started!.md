@@ -5,11 +5,11 @@ If you want, you can use table groups to group tables together. To create a new 
 ### Add Table
 To create a new table, click the table button [T] on the table group where you want your new table to be.
 
-###Add Field
+### Add Field
 To create a new field, click the F-button on the table.
 Type the name of the field ("UserName" in this example) and also type. If type is "string", you also need to specify the length (100 in this example)
 
-###Add Foreign Key / Parent relation
+### Add Foreign Key / Parent relation
 To create a foreign key to a parent table, click the R-button on the table. Enter the object name of the parent. By default, this name is the same as the table name. "Department" in this example
 
 In this example, we have just added a foreign key to the Person table to Department table. I.e. each person will belong to one Department.
