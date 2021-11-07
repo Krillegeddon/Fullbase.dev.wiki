@@ -1,5 +1,3 @@
-# Geting started
-
 First of all, the installation package is not done yet, so you need to do some extra manual steps in order to run Fullbase.
 
 1. Download the zip file Fullbase.zip.
