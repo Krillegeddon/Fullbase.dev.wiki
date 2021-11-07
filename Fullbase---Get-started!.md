@@ -33,8 +33,11 @@ If all works out, you can now open the backend solution with Visual Studio and t
 In Visual Studio, go the Program.cs file and change your QueryString work on your PC. Also, Program.cs is not managed by Fullbase, so you can add your own custom logic to set the Query String.
 
 In VS Code, go to App.svelte and add your custom logic to connect to correct host/port, add this import statement:
+
 `import { fetchers } from "./WebApi";`
+
 And then add your code to specify the correct url, e.g:
+
 `fetchers.ApiBaseUrl = "https://localhost:44326/";`
 
 App.svelte is not managed by Fullbase, so you can add your own code as you wish. Also, make note that the Sample Project includes some dummy code around authentication also. The intention is of course that you shall add your own authentication here.
