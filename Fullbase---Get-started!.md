@@ -14,6 +14,7 @@ First of all, the installation package is not done yet, so you need to do some e
 8. Hit Create button and wait. This can take up to a minute and no progress bar is shown yet!
 9. Open SQL Management Studio and create a database with the same name as the project name in steps before (e.g. "SammpleProject").
 10. Go to the root folder of your new application, e.g. c:\Git\SampleProject and edit SampleProject.user.json. For some PCs the queryString must be edited, typically "localhost" must be changed to your computer's name.
+11. If adding to source control, make sure you ignore SampleProject.user.json but include SampleProject.json. The User specific file will include your personal information, like what is expanded, and your local paths and query string. SampleProject.json includes all the project specific information that all members of a team must have.
 
 Done!
 
