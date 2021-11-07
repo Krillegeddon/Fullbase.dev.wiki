@@ -15,7 +15,18 @@ First of all, the installation package is not done yet, so you need to do some e
 
 Done!
 
-To start 
+To start fullbase, just go to your installation folder of Fullbase and run "Start Fullbase.bat" - or bin\FullbaseWebApi.exe.
+
+A command window will open up and the port will be shown, typically "https://*.5557".
+
+Use that port number and surf to https://localhost:5557/ (or the port that was displayed in previous step).
+
+You are up and running now!
+
+You can just try hitting Save and Fullbase will now generate the database tables in your newly created database.
+
+If there are any issues, please free to add Issues here on GitHub or contact me directly; christian@fullbase.dev.
+
 
 
 
