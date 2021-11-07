@@ -1,6 +1,8 @@
 Hello, and welcome to Fullbase.
 
-Please check out the section about how to get started! I have not managed to get a complete installation package, but it should be fairly simple anyhow.
+## Releases:
+### 2021-11-07, version 0.1.0.0
+First official release. Please download zip file in this repo and follow the steps in the Getting started-section of this wiki.
 
 If there are any issues, please add Issue here on GitHub, or contact me on christian@fullbase.dev.
 
