@@ -5,6 +5,7 @@ First of all, the installation package is not done yet, so you need to do some e
 * VS Code
 * SQL Server
 
+**Installation**
 1. Download the zip file Fullbase.zip.
 2. If you place it in folder c:\Temp and extract it, the root folder will become c:\Temp\Fullbase. Extract the files.
 3. Go to bin folder and start FullbaseAdministrator.exe **(Start as Administrator)**
