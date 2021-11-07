@@ -1,4 +1,4 @@
-# Hello and welcome to Fullbase
+# Geting started
 
 First of all, the installation package is not done yet, so you need to do some extra manual steps in order to run Fullbase.
 
