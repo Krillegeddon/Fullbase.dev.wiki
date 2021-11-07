@@ -1,5 +1,14 @@
-Hello,
+# Hello and welcome to Fullbase
 
-I was trying to paste my reference document here, but for some reason, the images/screen-dumps where not going through. Just like web was back in 1996, you need to upload images to an external source and then refer them with &lt;img src=""/&gt;... that is not gonna happen. Will look through how to communicate documentation.
+First of all, the installation package is not done yet, so you need to do some extra manual steps in order to run Fullbase.
 
-//Krillegeddon 
+1. Download the zip file Fullbase.zip.
+
+2. If you place it in folder c:\Temp and extract it, the root folder will become c:\Temp\Fullbase. Extract the files.
+
+3. Go to bin folder and start FullbaseAdministrator.exe **(Start as Administrator)**
+
+4. In the first tab (Folder setup), change the Installation folder to be the root folder of you installation (remove \bin in the end). Hit Save. This will make sure Fullbase knows which folder it is installed in.
+
+
+
