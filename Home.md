@@ -4,6 +4,8 @@ To get started, visit my [Getting Started page](https://github.com/Krillegeddon/
 
 If you are a great frontend developer, check out if you want to [Get involved?](https://github.com/Krillegeddon/Fullbase.dev/wiki/Get-involved%3F)
 
+If you are interested in licensing or other questions, check out the [Licensing and Q&A](https://github.com/Krillegeddon/Fullbase.dev/wiki/Licensing-Q&A)
+
 ## Releases:
 ### 2021-11-07, version 0.1.0.0
 First official release. Please download zip file in this repo and follow the steps in the Getting started-section of this wiki.
