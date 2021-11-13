@@ -1,4 +1,4 @@
-First of all, the installation package is not done yet, so you need to do some extra manual steps in order to run Fullbase.
+First of all, the installation package is not fully done yet (I'm aiming for an npm -install in the future), so you need to do some extra manual steps in order to run Fullbase.
 
 **Prerequisites:**
 * Visual Studio 2019
