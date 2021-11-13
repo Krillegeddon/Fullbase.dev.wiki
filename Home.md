@@ -1,6 +1,6 @@
 Hello, and welcome to Fullbase.
 
-To get started, visit my 
+To get started, visit my [Getting Started page](https://github.com/Krillegeddon/Fullbase.dev/wiki/Fullbase,-getting-started)
 
 ## Releases:
 ### 2021-11-07, version 0.1.0.0
