@@ -1,5 +1,7 @@
 Hello, and welcome to Fullbase.
 
+To get started, visit my 
+
 ## Releases:
 ### 2021-11-07, version 0.1.0.0
 First official release. Please download zip file in this repo and follow the steps in the Getting started-section of this wiki.
