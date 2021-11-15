@@ -4,6 +4,10 @@ When done with the installation, I suggest you have a look at this video, which 
 
 [https://www.youtube.com/watch?v=qNnTbHdgf9Q](https://www.youtube.com/watch?v=qNnTbHdgf9Q)
 
+... and also, don't miss the latest feature, which is Enum tables (being able to add data into tables directly from Fullbase):
+
+[https://www.youtube.com/watch?v=S0nWAWisnkM](https://www.youtube.com/watch?v=S0nWAWisnkM)
+
 **Prerequisites:**
 * Visual Studio 2019
 * VS Code
