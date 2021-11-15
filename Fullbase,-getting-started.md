@@ -1,3 +1,6 @@
+This video describes most of the steps described on this page:
+[https://youtu.be/AZwkOu7Wlsg](https://youtu.be/AZwkOu7Wlsg)
+
 First of all, the installation package is not fully done yet (I'm aiming for an npm -install in the future), so you need to do some extra manual steps in order to run Fullbase.
 
 When done with the installation, I suggest you have a look at this video, which covers most of Fullbase functionality. After you are up and running, I think it is a good idea that you try things out together with the video:
