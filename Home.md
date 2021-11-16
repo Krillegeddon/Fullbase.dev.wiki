@@ -8,7 +8,7 @@ If you are interested in licensing or other questions, check out the [Licensing 
 
 ## Releases:
 ### 2021-11-14, version 0.2.0.0
-Added more Enum tables. https://www.youtube.com/watch?v=S0nWAWisnkM
+Added Enum tables. https://www.youtube.com/watch?v=S0nWAWisnkM
 
 ### 2021-11-07, version 0.1.0.0
 First official release. Please download zip file in this repo and follow the steps in the Getting started-section of this wiki.
