@@ -7,6 +7,9 @@ If you are a great frontend developer, check out if you want to [Get involved?](
 If you are interested in licensing or other questions, check out the [Licensing and Q&A](https://github.com/Krillegeddon/Fullbase.dev/wiki/Licensing-Q&A)
 
 ## Releases:
+### 2021-11-14, version 0.2.1.0
+Minor bug fixes.
+
 ### 2021-11-14, version 0.2.0.0
 Added Enum tables. https://www.youtube.com/watch?v=S0nWAWisnkM
 
