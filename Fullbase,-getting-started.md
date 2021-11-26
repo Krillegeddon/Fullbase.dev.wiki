@@ -60,7 +60,7 @@ And then add your code to specify the correct url, e.g:
 
 App.svelte is not managed by Fullbase, so you can add your own code as you wish. Also, make note that the Sample Project includes some dummy code around authentication. The intention is of course that you shall add your own authentication here.
 
-If there are any issues, please free to add Issues here on GitHub or contact me directly; christian@fullbase.dev.
+If there are any issues, please feel free to add Issues here on GitHub or contact me directly; christian@fullbase.dev.
 
 
 
