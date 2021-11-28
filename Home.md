@@ -7,8 +7,10 @@ If you are a great frontend developer, check out if you want to [Get involved?](
 If you are interested in licensing or other questions, check out the [Licensing and Q&A](https://github.com/Krillegeddon/Fullbase.dev/wiki/Licensing-Q&A)
 
 ## Releases:
-### 2021-11-25, version 0.2.2.0
-Video will come during weekend and two new nice features will be shown. Stay tuned! :-)
+### 2021-11-28, version 0.2.3.0
+Possibility to add tables from another database + migrating data.
+Possibility to link custom SQL to adding/removing of columns and tables.
+*Video link TBD*
 
 ### 2021-11-14, version 0.2.1.0
 Minor bug fixes.
