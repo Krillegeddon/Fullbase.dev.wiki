@@ -10,7 +10,8 @@ If you are interested in licensing or other questions, check out the [Licensing 
 ### 2021-11-28, version 0.2.3.0
 Possibility to add tables from another database + migrating data.
 Possibility to link custom SQL to adding/removing of columns and tables.
-*Video link TBD*
+
+https://www.youtube.com/watch?v=yEjZuwt-bOM
 
 ### 2021-11-14, version 0.2.1.0
 Minor bug fixes.
