@@ -6,7 +6,10 @@ If you are a great frontend developer, check out if you want to [Get involved?](
 
 If you are interested in licensing or other questions, check out the [Licensing and Q&A](https://github.com/Krillegeddon/Fullbase.dev/wiki/Licensing-Q&A)
 
-## Releases:
+## Releases & News:
+### 2021-12-06, .NET 6.0
+I just tried upgrading the sample project to .NET 6.0 and Entity Framework 6.0. No code changes needed, it simply worked.
+
 ### 2021-11-28, version 0.2.3.0
 Possibility to add tables from another database + migrating data.
 Possibility to link custom SQL to adding/removing of columns and tables.
