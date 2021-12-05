@@ -8,7 +8,7 @@ If you are interested in licensing or other questions, check out the [Licensing 
 
 ## Releases & News:
 ### 2021-12-06, .NET 6.0
-I just tried upgrading the sample project to .NET 6.0 and Entity Framework 6.0. No code changes needed, it simply worked.
+I just tried upgrading the sample project to .NET 6.0 and Entity Framework 6.0. No code changes needed, it simply worked. I will however not update the templates in the in installation package, if there are people still working with .NET Core 3.1.
 
 ### 2021-11-28, version 0.2.3.0
 Possibility to add tables from another database + migrating data.
