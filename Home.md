@@ -7,6 +7,9 @@ If you are a great frontend developer, check out if you want to [Get involved?](
 If you are interested in licensing or other questions, check out the [Licensing and Q&A](https://github.com/Krillegeddon/Fullbase.dev/wiki/Licensing-Q&A)
 
 ## Releases & News:
+### 2021-12-14, version 0.2.7.0
+Made it possible to import enum table values from source database, where no identity-primary key is available.
+
 ### 2021-12-12, version 0.2.6.0
 Made importing (from source database) more robust.
 
