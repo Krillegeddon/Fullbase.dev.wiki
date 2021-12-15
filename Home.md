@@ -9,6 +9,7 @@ If you are interested in licensing or other questions, check out the [Licensing 
 ## Releases & News:
 ### 2021-12-15, version 0.2.9.0
 Made it possible to import values from a source database that lacks a proper primary key.
+Added more error messages.
 
 ### 2021-12-14, version 0.2.7.0
 Made it possible to import enum table values from source database, where no identity-primary key is available.
