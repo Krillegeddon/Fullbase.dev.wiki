@@ -8,8 +8,8 @@ If you are interested in licensing or other questions, check out the [Licensing 
 
 ## Releases & News:
 ### 2022-01-08, version 0.2.10.0
-Possibility to use custom lookups - lookup data differently in different parts of your application
-Possibility to add custom code in backend code for queries
+-Possibility to use custom lookups - lookup data differently in different parts of your application
+-Possibility to add custom code in backend code for queries
 
 ### 2021-12-15, version 0.2.9.0
 Made it possible to import values from a source database that lacks a proper primary key.
