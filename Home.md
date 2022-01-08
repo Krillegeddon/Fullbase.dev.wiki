@@ -8,25 +8,25 @@ If you are interested in licensing or other questions, check out the [Licensing 
 
 ## Releases & News:
 ### 2022-01-08, version 0.2.10.0
--Possibility to use custom lookups - lookup data differently in different parts of your application
--Possibility to add custom code in backend code for queries
+* Possibility to use custom lookups - lookup data differently in different parts of your application
+* Possibility to add custom code in backend code for queries
 
 ### 2021-12-15, version 0.2.9.0
-Made it possible to import values from a source database that lacks a proper primary key.
-Added more error messages.
+* Made it possible to import values from a source database that lacks a proper primary key.
+* Added more error messages.
 
 ### 2021-12-14, version 0.2.7.0
-Made it possible to import enum table values from source database, where no identity-primary key is available.
+* Made it possible to import enum table values from source database, where no identity-primary key is available.
 
 ### 2021-12-12, version 0.2.6.0
-Made importing (from source database) more robust.
+* Made importing (from source database) more robust.
 
 ### 2021-12-06, .NET 6.0
 I just tried upgrading the sample project to .NET 6.0 and Entity Framework 6.0. No code changes needed, it simply worked. I will however not update the templates in the in installation package, if there are people still working with .NET Core 3.1.
 
 ### 2021-11-28, version 0.2.3.0
-Possibility to add tables from another database + migrating data.
-Possibility to link custom SQL to adding/removing of columns and tables.
+* Possibility to add tables from another database + migrating data.
+* Possibility to link custom SQL to adding/removing of columns and tables.
 
 https://www.youtube.com/watch?v=yEjZuwt-bOM
 
@@ -34,7 +34,7 @@ https://www.youtube.com/watch?v=yEjZuwt-bOM
 Minor bug fixes.
 
 ### 2021-11-14, version 0.2.0.0
-Added Enum tables. https://www.youtube.com/watch?v=S0nWAWisnkM
+* Added Enum tables. https://www.youtube.com/watch?v=S0nWAWisnkM
 
 ### 2021-11-07, version 0.1.0.0
 First official release. Please download zip file in this repo and follow the steps in the Getting started-section of this wiki.
