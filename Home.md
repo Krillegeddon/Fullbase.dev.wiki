@@ -10,8 +10,8 @@ If you are interested in licensing or other questions, check out the [Licensing 
 ### 2022-01-17, version 0.2.11.0
 * Possibility to order fields within a container
 * Made it possible to search with more variations:
-** Numeric: Exact Match, Less Than and More Than
-** String: Exact Match, Contains and Starts With
+   * Numeric: Exact Match, Less Than and More Than
+   * String: Exact Match, Contains and Starts With
 
 Demo: [tbd]
 
