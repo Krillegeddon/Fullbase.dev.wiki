@@ -7,6 +7,15 @@ If you are a great frontend developer, check out if you want to [Get involved?](
 If you are interested in licensing or other questions, check out the [Licensing and Q&A](https://github.com/Krillegeddon/Fullbase.dev/wiki/Licensing-Q&A)
 
 ## Releases & News:
+### 2022-01-17, version 0.2.11.0
+* Possibility to order fields within a container
+* Made it possible to search with more variations:
+** Numeric: Exact Match, Less Than and More Than
+** String: Exact Match, Contains and Starts With
+
+Demo: [tbd]
+
+
 ### 2022-01-08, version 0.2.10.0
 * Possibility to use custom lookups - lookup data differently in different parts of your application
 * Possibility to add custom code in backend code for queries
