@@ -13,7 +13,7 @@ If you are interested in licensing or other questions, check out the [Licensing 
    * Numeric: Exact Match, Less Than and More Than
    * String: Exact Match, Contains and Starts With
 
-Demo: [tbd]
+Demo: https://youtu.be/W5YU6ltzMyQ
 
 
 ### 2022-01-08, version 0.2.10.0
