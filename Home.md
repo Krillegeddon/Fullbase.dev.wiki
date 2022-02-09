@@ -7,6 +7,13 @@ If you are a great frontend developer, check out if you want to [Get involved?](
 If you are interested in licensing or other questions, check out the [Licensing and Q&A](https://github.com/Krillegeddon/Fullbase.dev/wiki/Licensing-Q&A)
 
 ## Releases & News:
+### 2022-02-09, version 0.2.12.0
+* New Query Editor. No more hack with textarea. Tables are selected via a very user friendly interface and hierarchy is created based on the relations between tables.
+* Visual improvements on DateTime control in generated application
+* Reference manual on Fullbase Developer has been updated.
+
+Demo: TBD
+
 ### 2022-01-17, version 0.2.11.0
 * Possibility to order fields within a container
 * Made it possible to search with more variations:
