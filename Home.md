@@ -10,6 +10,7 @@ If you are interested in licensing or other questions, check out the [Licensing 
 ### 2022-02-09, version 0.2.12.0
 * New Query Editor. No more hack with textarea. Tables are selected via a very user friendly interface and hierarchy is created based on the relations between tables.
 * Visual improvements on DateTime control in generated application
+* Better split in the templates for TD-tags, based on datatype.
 * Reference manual on Fullbase Developer has been updated.
 
 Demo: TBD
