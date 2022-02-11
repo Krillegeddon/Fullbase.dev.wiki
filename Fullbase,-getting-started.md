@@ -15,6 +15,8 @@ When done with the installation, I suggest you have a look at this video, which 
 
 [https://www.youtube.com/watch?v=yEjZuwt-bOM&t=2s](https://www.youtube.com/watch?v=yEjZuwt-bOM&t=2s)
 
+... and basically go through the release list of the wiki home page and watch the demo-videos that you find interesting.
+
 **Prerequisites:**
 * Visual Studio 2019 or 2022 + Entity Framework 3.1 or 6.0
 * VS Code
