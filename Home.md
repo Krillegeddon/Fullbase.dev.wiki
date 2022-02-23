@@ -7,6 +7,11 @@ If you are a great frontend developer, check out if you want to [Get involved?](
 If you are interested in licensing or other questions, check out the [Licensing and Q&A](https://github.com/Krillegeddon/Fullbase.dev/wiki/Licensing-Q&A)
 
 ## Releases & News:
+### 2022-02-23, version 0.2.13.0
+* Enhanced templates
+* Authorization enhancements (cleaner code is generated to hide/disable fields depending on authorization)
+* More flexible handling of filtering numeric values in c#-code. All numeric types are now supported for searching (not only int).
+
 ### 2022-02-09, version 0.2.12.0
 * New Query Editor. No more hack with textarea. Tables are selected via a very user friendly interface and hierarchy is created based on the relations between tables.
 * Visual improvements on DateTime control in generated application
