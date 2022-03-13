@@ -8,7 +8,7 @@ If you are interested in licensing or other questions, check out the [Licensing 
 
 ## Releases & News:
 
-### 2022-03-13, version 0.2.14.0 (UNDER WORK, will soon be available)
+### 2022-03-??, version 0.2.14.0 (Pending release!!)
 * When a field is hidden from user (based on authorization), the value is cleared from backend so that the value doesn't leave the server (in case someone is calling the API directly.
 * When a field is read-only (based on authorization), the value is not updated on the backend. This means it's impossible to update a value even if calling the API directly.
 * Slight enhancment on authorization mechanism. It is not possible to enter a default behaviour and then override this on certain roles. This is a huge benefit when new roles are added to the system, you only need to address the fields that are of interest.
