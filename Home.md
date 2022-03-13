@@ -11,10 +11,10 @@ If you are interested in licensing or other questions, check out the [Licensing 
 ### 2022-03-??, version 0.2.14.0 (Pending release!!)
 * When a field is hidden from user (based on authorization), the value is cleared from backend so that the value doesn't leave the server (in case someone is calling the API directly.
 * When a field is read-only (based on authorization), the value is not updated on the backend. This means it's impossible to update a value even if calling the API directly.
-* Slight enhancment on authorization mechanism. It is not possible to enter a default behaviour and then override this on certain roles. This is a huge benefit when new roles are added to the system, you only need to address the fields that are of interest.
-* It is now possible to parameterize properties into a template. E.g. you can create a generic template for an input field with string length validation. You can then parameterize the maximum lenght, meaning that different fields can use the same template, but with different values for maximum length.
+* Slight enhancement on authorization mechanism. It is now possible to enter a default behavior and then override this on certain roles. This is a huge benefit when new roles are added to the system, you only need to address the fields that are of interest.
+* It is now possible to parameterize properties into a template. E.g. you can create a generic template for an input field with string length validation. You can then parameterize the maximum length, meaning that different fields can use the same template, but with different values for maximum length.
 * A template with validation script can also attach C# code with the same type of validation. This is called whenever a form is saved, on the backend. This ensures that invalid data cannot be saved, even if someone is calling the API directly. The same parameterized properties can be used for this C# code also.
-* A new mechanism for field- and form-validation. Each field can have a validation-script returning true/false and an error message. The form validation is using each and every field and its status. If the field is invalid, a message is shown. If one or more fields are invalid on the form, it is not possible to save.
+* A new mechanism for field- and form-validation. Each field can have a validation-script returning true/false and an error message. The form validation is using each and every field and its status. If the field is invalid, a message is shown to user (I am using standard Bootstrap/invalid-functionality in the example project). If one or more fields are invalid on the form, it is not possible to save.
 
 ### 2022-02-23, version 0.2.13.0
 * Enhanced templates
