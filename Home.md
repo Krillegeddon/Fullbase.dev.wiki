@@ -18,7 +18,7 @@ If you are interested in licensing or other questions, check out the [Licensing 
 * Possibility to put fields into separate cards
 * Tabbed view, make it possible to show only one child card at a time using tabs.
 * Possible to edit the built-in search filter, e.g. make it possible to add on custom code for searching a field. Numeric fields are by default possible to search for exact match, more than, less than... but now, you can add on whichever comparison you want.
-* Possible to show an overview of all pages and see which roles have access to them.
+* Possible to show an overview of all pages and see which roles have access to them. (PROBABLY NEXT RELEASE!)
 
 ### 2022-02-23, version 0.2.13.0
 * Enhanced templates
