@@ -15,7 +15,7 @@ If you are interested in licensing or other questions, check out the [Licensing 
 * It is now possible to parameterize properties into a template. E.g. you can create a generic template for an input field with string length validation. You can then parameterize the maximum length, meaning that different fields can use the same template, but with different values for maximum length.
 * A template with validation script can also attach C# code with the same type of validation. This is called whenever a form is saved, on the backend. This ensures that invalid data cannot be saved, even if someone is calling the API directly. The same parameterized properties can be used for this C# code also.
 * A new mechanism for field- and form-validation. Each field can have a validation-script returning true/false and an error message. The form validation is using each and every field and its status. If the field is invalid, a message is shown to user (I am using standard Bootstrap/invalid-functionality in the example project). If one or more fields are invalid on the form, it is not possible to save.
-* Possibility to put fields into separate cards
+* Possibility to put fields into separate cards. This is useful if you have a lot of fields on a table, and want to group sets of fields together.
 * Tabbed view, make it possible to show only one child card at a time using tabs.
 * Possible to edit the built-in search filter, e.g. make it possible to add on custom code for searching a field. Numeric fields are by default possible to search for exact match, more than, less than... but now, you can add on whichever comparison you want.
 * Possible to show an overview of all pages and see which roles have access to them. (PROBABLY NEXT RELEASE!)
